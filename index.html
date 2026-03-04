@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de Software Frontend JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1> Desarrollo de Software Frontend JavaScript</h1>
+        <p>Explorando clases, herencia y sobrescritura de métodos</p>
+    </header>
+
+    <main>
+        
+        <section id="investigacion" class="section">
+            <h2> Investigación Teórica</h2>
+            
+            <div class="teoria-card">
+                <h3>¿Qué es una clase en JavaScript?</h3>
+                <p>
+                    Una clase en JavaScript es una plantilla o modelo para crear objetos. Fue introducida en ES6 (ECMAScript 2015) como una mejora sintáctica sobre la herencia basada en prototipos existente. Las clases encapsulan datos (propiedades) y comportamientos (métodos) que los objetos creados a partir de ellas tendrán. Por ejemplo, una clase <code>Producto</code> puede tener propiedades como <code>nombre</code>, <code>precio</code> y métodos como <code>mostrarDetalle()</code>. Las clases facilitan la organización del código y promueven la reutilización mediante la herencia (Mozilla Developer Network, 2024).
+                </p>
+            </div>
+
+            <div class="teoria-card">
+                <h3>¿Qué es la herencia (extends)?</h3>
+                <p>
+                    La herencia es un principio fundamental de la programación orientada a objetos que permite crear una nueva clase basada en una clase existente. En JavaScript, la palabra clave <code>extends</code> se utiliza para establecer esta relación. La clase hija (subclase) hereda todas las propiedades y métodos de la clase padre (superclase), pudiendo agregar nuevos atributos o modificar los existentes. Por ejemplo, <code>ProductoElectronico extends Producto</code> hereda todas las características de Producto y añade su propia propiedad <code>garantia</code> (W3Schools, 2024).
+                </p>
+            </div>
+
+            <div class="teoria-card">
+                <h3>¿Qué es la sobrescritura de métodos (override)?</h3>
+                <p>
+                    La sobrescritura de métodos ocurre cuando una clase hija proporciona una implementación específica de un método que ya existe en su clase padre. Esto permite que el comportamiento heredado sea personalizado para las necesidades de la subclase. Por ejemplo, si la clase <code>Producto</code> tiene un método <code>mostrarDetalle()</code>, la clase <code>ProductoElectronico</code> puede sobrescribir este método para incluir información adicional sobre la garantía del producto (MDN Web Docs, 2024).
+                </p>
+            </div>
+
+            <div class="teoria-card">
+                <h3>¿Para qué sirve super() en un constructor?</h3>
+                <p>
+                    La función <code>super()</code> es utilizada en el constructor de una clase hija para llamar al constructor de la clase padre. Es obligatorio usarla antes de poder utilizar <code>this</code> en el constructor de la subclase. <code>super()</code> se encarga de inicializar las propiedades heredadas de la clase padre, asegurando que el objeto se construya correctamente. Por ejemplo, en <code>ProductoElectronico</code>, <code>super(nombre, precio)</code> llama al constructor de <code>Producto</code> para establecer nombre y precio antes de agregar la propiedad específica <code>garantia</code> (GeeksforGeeks, 2024).
+                </p>
+            </div>
+
+            <div class="fuentes">
+                <h4> Fuentes consultadas:</h4>
+                <ul>
+                    <li>Mozilla Developer Network. (2024). "Classes - JavaScript". Recuperado de <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes" target="_blank">MDN Web Docs</a></li>
+                    <li>W3Schools. (2024). "JavaScript Class extends". Recuperado de <a href="https://www.w3schools.com/jsref/jsref_class_extends.asp" target="_blank">W3Schools</a></li>
+                    <li>GeeksforGeeks. (2024). "Super keyword in JavaScript". Recuperado de <a href="https://www.geeksforgeeks.org/super-keyword-in-javascript/" target="_blank">GeeksforGeeks</a></li>
+                </ul>
+            </div>
+        </section>
+
+        
+        <section id="resultado" class="section">
+            <h2> Resultado: Producto Electrónico</h2>
+            
+            <div class="producto-container">
+                <button id="mostrarDetalleBtn" class="btn">Ver Detalle del Producto</button>
+                
+                <div id="productoCard" class="producto-card hidden">
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Actividad: Clases, Herencia y Sobrescritura en JavaScript</p>
+    </footer>
+
+   
+    <script src="clases.js"></script>
+</body>
+</html>
